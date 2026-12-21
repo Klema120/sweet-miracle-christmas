@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env*
+*.pem
+*.key
+*.p12
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.local
+*.tsbuildinfo
+playwright-report/
+test-results/
+coverage/
+.cache/

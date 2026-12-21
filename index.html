@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="preload"
+      href="%BASE_URL%fonts/montserrat-cyrillic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="%BASE_URL%fonts/manrope-cyrillic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="%BASE_URL%images/stage-800.webp"
+      as="image"
+      fetchpriority="high"
+      media="(max-width: 759px)"
+    />
+    <link
+      rel="preload"
+      href="%BASE_URL%images/stage.webp"
+      as="image"
+      fetchpriority="high"
+      media="(min-width: 760px)"
+    />
+    <link rel="preload" href="%BASE_URL%images/closed.webp" as="image" fetchpriority="high" />
+    <title>__TITLE__</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
